@@ -31,7 +31,7 @@ function App() {
               />
               <Button
                 type='submit'
-                className='absolute right-1 h-8 px-4'
+                className='absolute right-1 h-8 px-4 bg-[#353535]'
               >
                 Cari
               </Button>
