@@ -17,7 +17,7 @@ import {
 function App() {
 
   return (
-    <>
+    <div className='flex min-h-screen flex-col'>
       <header className='px-5 py-5'>
         <nav className='mx-auto flex w-full max-w-7xl items-center justify-between mb-5'>
           
@@ -34,7 +34,7 @@ function App() {
         </nav>
       </header>
 
-      <main className='px-5 mb-10'>
+      <main className='flex-1 px-5 mb-10'>
           <div className='flex mx-auto max-w-7xl items-center justify-between'>
           <DropdownMenu>
             <DropdownMenuTrigger render={<Button variant="outline" />} className='py-5 w-36 flex justify-between gap-2 rounded-xl bg-[#f5f3f4] border-[0.5px]'>
@@ -104,7 +104,7 @@ function App() {
       <footer className='flex justify-center items-center mx-auto w-full items-center bg-[#F8F7F7] h-24'>
         <span className='text-sm'>Built and designed with love by Amanda Mahendra</span>
       </footer>
-    </>
+    </div>
   )
 }
 
