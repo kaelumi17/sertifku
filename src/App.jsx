@@ -37,7 +37,7 @@ function App() {
       <main className='flex-1 px-5 mb-10'>
           <div className='flex mx-auto max-w-7xl items-center justify-between'>
           <DropdownMenu>
-            <DropdownMenuTrigger render={<Button variant="outline" />} className='py-5 w-36 flex justify-between gap-2 rounded-xl bg-[#f5f3f4] border-[0.5px]'>
+            <DropdownMenuTrigger render={<Button variant="outline" />} className='py-5 w-36 flex justify-between gap-2 rounded-xl bg-[#F8F7F7] border-[0.5px]'>
               Semua
               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down preview-icon"><path d="m6 9 6 6 6-6"/></svg>
             </DropdownMenuTrigger>
@@ -75,7 +75,7 @@ function App() {
               <Input
                 type="text"
                 placeholder='Cari sertifikat...'
-                className='h-10 w-full py-2 pl-10 pr-20 bg-[#f5f3f4] border-[0.5px]'
+                className='h-10 w-full py-2 pl-10 pr-20 bg-[#F8F7F7] border-[0.5px]'
               />
             </div>
           </form>
@@ -86,13 +86,26 @@ function App() {
 
           <article className='flex w-full overflow-hidden rounded-2xl border border-neutral-200 bg-white transition hover:shadow-md sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] '>
 
-            <div className='flex-col aspect-[7/5] w-full items-center justify-center bg-[#f5f3f4] p-3'>
+            <div className='flex-col aspect-[8/5] w-full items-center justify-center bg-[#F8F7F7] p-3 '>
               <img
                 src='../public/sertifikat/wordpress/wordpress-development.webp'
                 alt='Sertifikat Wordpress Development'
-                className='h-full w-full object-contain'
+                className='h-full w-full object-contain mb-2'
               />
-              <span>Wordpress Development</span>
+
+              <div className='flex justify-between'>
+                <div className='flex flex-col font-normal text-[12px] gap-[2px]'>
+                  <span className='text-[#004643] font-medium'>Wordpress</span>
+                  <span className='text-[#727272] text-[16px] mb-1'>Wordpress Development</span>
+                  <span className='text-[#888888]'>Oct 2025</span>
+                </div>
+
+                <div className='text-[12px]'>
+                  <span className='px-3 py-1 rounded-2xl border border-neutral-200 text-[#004643]'>
+                    MySkill
+                  </span>
+                </div>
+              </div>
             </div>
 
           </article>
