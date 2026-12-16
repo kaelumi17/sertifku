@@ -14,6 +14,8 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 
+import CertificateCard from './components/CertificateCard';
+
 function App() {
 
   return (
@@ -84,31 +86,34 @@ function App() {
         {/* Card Sertifikat */}
         <section className='mx-auto mt-8 flex  max-w-7xl items-center justify-between gap-4'>
 
-          <article className='flex w-full overflow-hidden rounded-2xl border border-neutral-200 bg-white transition hover:shadow-md sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)] '>
+          <CertificateCard 
+          image='/sertifikat/wordpress/wordpress-development.webp'
+          title='Wordpress Development'
+          category='Wordpress'
+          date='Oct 2025'
+          issuer='MySkill' />
 
-            <div className='flex-col aspect-[8/5] w-full items-center justify-center bg-[#F8F7F7] p-3 '>
-              <img
-                src='../public/sertifikat/wordpress/wordpress-development.webp'
-                alt='Sertifikat Wordpress Development'
-                className='h-full w-full object-contain mb-2'
-              />
+          <CertificateCard 
+          image='/sertifikat/ai-engineer/ai-engineer.webp'
+          title='AI Engineer'
+          category='Artificial Intelligence'
+          date='Jul 2026'
+          issuer='IBM x Dicoding'
+          />
 
-              <div className='flex justify-between'>
-                <div className='flex flex-col font-normal text-[12px] gap-[2px]'>
-                  <span className='text-[#004643] font-medium'>Wordpress</span>
-                  <span className='text-[#727272] text-[16px] mb-1'>Wordpress Development</span>
-                  <span className='text-[#888888]'>Oct 2025</span>
-                </div>
-
-                <div className='text-[12px]'>
-                  <span className='px-3 py-1 rounded-2xl border border-neutral-200 text-[#004643]'>
-                    MySkill
-                  </span>
-                </div>
-              </div>
-            </div>
-
-          </article>
+          <CertificateCard 
+          image='/sertifikat/wordpress/wordpress-development.webp'
+          title='Wordpress Development'
+          category='Wordpress'
+          date='Oct 2025'
+          issuer='MySkill' />
+          
+          <CertificateCard 
+          image='/sertifikat/wordpress/wordpress-development.webp'
+          title='Wordpress Development'
+          category='Wordpress'
+          date='Oct 2025'
+          issuer='MySkill' />
 
         </section>
 
