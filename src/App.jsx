@@ -84,7 +84,7 @@ function App() {
         </div>
 
         {/* Card Sertifikat */}
-        <section className='mx-auto mt-8 flex  max-w-7xl items-center justify-between gap-4'>
+        <section className='mx-auto mt-8 flex flex-wrap max-w-7xl items-center justify-between gap-4'>
 
           <CertificateCard 
           image='/sertifikat/wordpress/wordpress-development.webp'
@@ -102,19 +102,75 @@ function App() {
           />
 
           <CertificateCard 
-          image='/sertifikat/wordpress/wordpress-development.webp'
-          title='Wordpress Development'
-          category='Wordpress'
-          date='Oct 2025'
-          issuer='MySkill' />
-          
-          <CertificateCard 
-          image='/sertifikat/wordpress/wordpress-development.webp'
-          title='Wordpress Development'
-          category='Wordpress'
-          date='Oct 2025'
-          issuer='MySkill' />
+          image='/sertifikat/fullstack/Belajar Back-End Pemula dengan JavaScript.webp'
+          title='Belajar Back-End Pemula dengan JavaScript'
+          category='Full-Stack'
+          date='Nov 2026'
+          issuer='Dicoding' />
 
+          <CertificateCard 
+          image='/sertifikat/fullstack/Belajar Dasar AI.webp'
+          title='Belajar Dasar AI'
+          category='Full-Stack'
+          date='Aug 2026'
+          issuer='Dicoding' />
+
+          <CertificateCard 
+          image='/sertifikat/fullstack/Belajar Dasar Git dengan GitHub.webp'
+          title='Belajar Dasar Git dengan GitHub'
+          category='Full-Stack'
+          date='Aug 2026'
+          issuer='Dicoding' />
+
+          <CertificateCard 
+          image='/sertifikat/fullstack/Belajar Dasar Pemrograman JavaScript.webp'
+          title='Belajar Dasar Pemrograman JavaScript'
+          category='Full-Stack'
+          date='Sep 2026'
+          issuer='Dicoding' />
+
+          <CertificateCard 
+          image='/sertifikat/fullstack/Belajar Dasar Pemrograman Web.webp'
+          title='Belajar Dasar Pemrograman Web'
+          category='Full-Stack'
+          date='Sep 2026'
+          issuer='Dicoding' />
+
+          <CertificateCard 
+          image='/sertifikat/fullstack/Belajar Fundamental Aplikasi Web dengan React.webp'
+          title='Belajar Fundamental Aplikasi Web dengan React'
+          category='Full-Stack'
+          date='Okt 2026'
+          issuer='Dicoding' />
+
+          <CertificateCard 
+          image='/sertifikat/fullstack/Belajar Membuat Aplikasi Web dengan React.webp'
+          title='Belajar Membuat Aplikasi Web dengan React'
+          category='Full-Stack'
+          date='Sep 2026'
+          issuer='Dicoding' />
+
+          <CertificateCard 
+          image='/sertifikat/fullstack/Belajar Membuat Front-End Web untuk Pemula.webp'
+          title='Belajar Membuat Front-End Web untuk Pemula'
+          category='Full-Stack'
+          date='Sep 2026'
+          issuer='Dicoding' />
+
+          <CertificateCard 
+          image='/sertifikat/fullstack/Memulai Dasar Pemrograman untuk Menjadi Pengembang.webp'
+          title='Memulai Dasar Pemrograman untuk Menjadi Pengembang'
+          category='Full-Stack'
+          date='Aug 2026'
+          issuer='Dicoding' />
+
+          <CertificateCard 
+          image='/sertifikat/fullstack/Pengenalan ke Logika Pemrograman (Programming Logic 101).webp'
+          title='Pengenalan ke Logika Pemrograman (Programming Logic 101)'
+          category='Full-Stack'
+          date='Aug 2026'
+          issuer='Dicoding' />
+          
         </section>
 
       </main>
