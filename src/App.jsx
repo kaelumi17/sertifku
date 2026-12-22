@@ -14,6 +14,16 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 
+import {
+  Pagination,
+  PaginationContent,
+  PaginationEllipsis,
+  PaginationItem,
+  PaginationLink,
+  PaginationNext,
+  PaginationPrevious,
+} from "@/components/ui/pagination";
+
 import CertificateCard from './components/CertificateCard';
 
 function App() {
@@ -84,7 +94,7 @@ function App() {
         </div>
 
         {/* Card Sertifikat */}
-        <section className='mx-auto mt-8 flex flex-wrap max-w-7xl items-center justify-between gap-4'>
+        <section className='mx-auto mt-8 flex flex-wrap max-w-7xl items-center justify-between gap-4 mb-10'>
 
           <CertificateCard 
           image='/sertifikat/wordpress/wordpress-development.webp'
@@ -173,10 +183,37 @@ function App() {
           
         </section>
 
+        <section>
+              <Pagination className='text-[#353535]'>
+              <PaginationContent>
+                <PaginationItem>
+                  <PaginationPrevious href="#" />
+                </PaginationItem>
+                <PaginationItem>
+                  <PaginationLink href="#" isActive className='bg-[#F8F7F7]'>1</PaginationLink>
+                </PaginationItem>
+                <PaginationItem>
+                  <PaginationLink href="#">
+                    2
+                  </PaginationLink>
+                </PaginationItem>
+                <PaginationItem>
+                  <PaginationLink href="#">3</PaginationLink>
+                </PaginationItem>
+                <PaginationItem>
+                  <PaginationEllipsis />
+                </PaginationItem>
+                <PaginationItem>
+                  <PaginationNext href="#" />
+                </PaginationItem>
+              </PaginationContent>
+            </Pagination>
+        </section>
+
       </main>
 
       <footer className='flex justify-center items-center mx-auto w-full items-center bg-[#F8F7F7] h-24'>
-        <span className='text-sm'>Built and designed with love by Amanda Mahendra</span>
+        <span className='text-sm'>Built and designed with love by <span className='text-[#353535]'><b> Amanda Mahendra </b></span></span>
       </footer>
     </div>
   )
