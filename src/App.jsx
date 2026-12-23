@@ -1,6 +1,4 @@
 import './App.css'
-import logo from './assets/logo-transparant.png'; // import logo agar dapat dimuat pada tag img
-import pp from './assets/pp.png'; // import pp agar dapat dimuat
 
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -26,25 +24,16 @@ import {
 
 import CertificateCard from './components/CertificateCard';
 
+import Header from './components/Header';
+
+import Footer from './components/Footer';
+
 function App() {
 
   return (
     <div className='flex min-h-screen flex-col'>
-      <header className='px-5 py-5'>
-        <nav className='mx-auto flex w-full max-w-7xl items-center justify-between mb-5'>
-          
-          {/* logo */}
-          <img src={logo} className='w-34' alt="logo" />
-
-          <div className='flex gap-3 items-center'>
-            {/* photo profile */}
-            <img src={pp} className='w-10 rounded-full' alt="photo profile" />
-
-            {/* nama lengkap akun */}
-            <span className='text-[#404040]'>Amanda Mahendra</span>
-          </div>
-        </nav>
-      </header>
+     
+     <Header/>
 
       <main className='flex-1 px-5 mb-10'>
           <div className='flex mx-auto max-w-7xl items-center justify-between'>
@@ -212,9 +201,8 @@ function App() {
 
       </main>
 
-      <footer className='flex justify-center items-center mx-auto w-full items-center bg-[#F8F7F7] h-24'>
-        <span className='text-sm'>Built and designed with love by <span className='text-[#353535]'><b> Amanda Mahendra </b></span></span>
-      </footer>
+      <Footer/>
+      
     </div>
   )
 }
