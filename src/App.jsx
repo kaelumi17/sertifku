@@ -46,8 +46,6 @@ function App() {
               <DropdownMenuGroup>
                 <DropdownMenuItem>UI/UX Design</DropdownMenuItem>
                 <DropdownMenuItem>Full Stack</DropdownMenuItem>
-                <DropdownMenuItem>Frontend</DropdownMenuItem>
-                <DropdownMenuItem>Backend</DropdownMenuItem>
                 <DropdownMenuItem>AI Engineer</DropdownMenuItem>
               </DropdownMenuGroup>
             </DropdownMenuContent>
