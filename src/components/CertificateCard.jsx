@@ -3,9 +3,10 @@ import React from 'react'
 // { image, title, category, date, issuer } adalah props yang dikirim dari App.jsx
 function CertificateCard({ image, title, category, date, issuer }) {
   return (
-    <article className='flex h-full flex-col overflow-hidden rounded-2xl border border-neutral-200 bg-[#F8F7F7] p-3 transition hover:shadow-md'>
+    /* Border solid tipis (1px) dengan warna lebih kontras (#BFBBB7) agar tegas & premium tanpa garis putus-putus */
+    <article className='flex h-full flex-col overflow-hidden rounded-2xl border border-[#d7d2cd] bg-[#F8F7F7] p-3 shadow-[0_1px_2px_rgba(0,0,0,0.03)] transition hover:border-[#9E9A96] hover:shadow-md'>
 
-      <div className='flex h-36 w-full items-center justify-center overflow-hidden rounded-xl bg-white/70 p-2'>
+      <div className='flex h-47 w-full items-center justify-center overflow-hidden rounded-xl border-[#DFDCD9] bg-white/80 p-2'>
         <img
           src={image}
           alt={title}
@@ -24,7 +25,7 @@ function CertificateCard({ image, title, category, date, issuer }) {
 
         <div className='mt-auto flex items-center justify-between gap-2 pt-3 text-[11px]'>
           <span className='text-[#888888]'>{date}</span>
-          <span className='shrink-0 whitespace-nowrap rounded-2xl border border-neutral-200 bg-white px-2.5 py-0.5 text-[#004643]'>
+          <span className='shrink-0 whitespace-nowrap rounded-2xl border border-[#D4D0CC] bg-white px-2.5 py-0.5 text-[#004643]'>
             {issuer}
           </span>
         </div>
