@@ -36,7 +36,6 @@ function App() {
       <Header />
 
       <main className='flex flex-1 flex-col'>
-        {/* Section Filter & Pencarian: lebar responsif agar rapi di layar 1080p, tablet, dan mobile */}
         <div className='w-full border-b border-dashed border-[#C8C4C0] px-3 sm:px-6 lg:px-10 xl:px-14'>
           <div className='mx-auto flex w-full max-w-8xl flex-col items-stretch justify-between gap-3 border-x border-dashed border-[#C8C4C0] px-4 py-3.5 sm:flex-row sm:items-center sm:px-6 sm:py-4 min-[2000px]:max-w-screen-2xl'>
             <DropdownMenu>
@@ -83,7 +82,6 @@ function App() {
           </div>
         </div>
 
-        {/* Card Sertifikat: 1 col mobile, 2 col tablet, 3 col di ~1080px (lg), 4 col di >=1280px (xl), melebar penuh ke 2xl hanya di layar 2K */}
         <div className='flex w-full flex-1 flex-col border-b border-dashed border-[#C8C4C0] px-3 sm:px-6 lg:px-10 xl:px-14'>
           <section className='mx-auto grid w-full max-w-8xl flex-1 content-start grid-cols-1 gap-4 border-x border-dashed border-[#C8C4C0] px-4 py-6 sm:grid-cols-2 sm:gap-5 sm:px-6 sm:py-8 lg:grid-cols-3 xl:grid-cols-4 min-[2000px]:max-w-screen-2xl min-[2000px]:gap-6'>
 
@@ -175,7 +173,6 @@ function App() {
           </section>
         </div>
 
-        {/* Section Pagination: meneruskan garis dashed kiri-kanan & garis pemisah menuju footer */}
         <div className='w-full border-b border-dashed border-[#C8C4C0] px-3 sm:px-6 lg:px-10 xl:px-14'>
           <section className='mx-auto w-full max-w-8xl border-x border-dashed border-[#C8C4C0] px-4 py-5 sm:px-6 min-[2000px]:max-w-screen-2xl'>
             <Pagination className='text-[#353535]'>
