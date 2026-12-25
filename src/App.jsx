@@ -36,13 +36,13 @@ function App() {
       <Header />
 
       <main className='flex flex-1 flex-col'>
-        {/* Section Filter & Pencarian: dibingkai garis dashed horizontal penuh & vertikal kiri-kanan */}
-        <div className='w-full border-b border-dashed border-[#C8C4C0] px-4 sm:px-6'>
-          <div className='mx-auto flex w-full max-w-screen-2xl flex-wrap items-center justify-between gap-4 border-x border-dashed border-[#C8C4C0] px-6 py-4'>
+        {/* Section Filter & Pencarian: lebar responsif agar rapi di layar 1080p, tablet, dan mobile */}
+        <div className='w-full border-b border-dashed border-[#C8C4C0] px-3 sm:px-6 lg:px-10 xl:px-14'>
+          <div className='mx-auto flex w-full max-w-8xl flex-col items-stretch justify-between gap-3 border-x border-dashed border-[#C8C4C0] px-4 py-3.5 sm:flex-row sm:items-center sm:px-6 sm:py-4 min-[2000px]:max-w-screen-2xl'>
             <DropdownMenu>
-              <DropdownMenuTrigger render={<Button variant="outline" />} className='py-5 w-36 flex justify-between gap-2 rounded-xl bg-[#F8F7F7] border-[0.5px]'>
+              <DropdownMenuTrigger render={<Button variant="outline" />} className='flex h-10 w-full justify-between gap-2 rounded-xl border-[0.5px] bg-[#F8F7F7] px-4 sm:w-36'>
                 Semua
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down preview-icon"><path d="m6 9 6 6 6-6" /></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-chevron-down preview-icon"><path d="m6 9 6 6 6-6" /></svg>
               </DropdownMenuTrigger>
               <DropdownMenuContent>
                 <DropdownMenuGroup>
@@ -54,7 +54,7 @@ function App() {
             </DropdownMenu>
 
             {/* // tombol pencarian */}
-            <form className='w-70 max-w-sm'>
+            <form className='w-full sm:w-64 md:w-72'>
               {/* icon search dan tombol cari */}
               <div className="relative flex items-center rounded-xl">
                 <svg
@@ -76,16 +76,16 @@ function App() {
                 <Input
                   type="text"
                   placeholder='Cari sertifikat...'
-                  className='h-10 w-full py-2 pl-10 pr-20 bg-[#F8F7F7] border-[0.5px]'
+                  className='h-10 w-full border-[0.5px] bg-[#F8F7F7] py-2 pl-10 pr-4'
                 />
               </div>
             </form>
           </div>
         </div>
 
-        {/* Card Sertifikat: dibingkai garis dashed kiri-kanan & garis bawah penuh */}
-        <div className='flex w-full flex-1 flex-col border-b border-dashed border-[#C8C4C0] px-4 sm:px-6'>
-          <section className='mx-auto grid w-full max-w-screen-2xl flex-1 content-start grid-cols-1 gap-6 border-x border-dashed border-[#C8C4C0] px-6 py-8 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4'>
+        {/* Card Sertifikat: 1 col mobile, 2 col tablet, 3 col di ~1080px (lg), 4 col di >=1280px (xl), melebar penuh ke 2xl hanya di layar 2K */}
+        <div className='flex w-full flex-1 flex-col border-b border-dashed border-[#C8C4C0] px-3 sm:px-6 lg:px-10 xl:px-14'>
+          <section className='mx-auto grid w-full max-w-8xl flex-1 content-start grid-cols-1 gap-4 border-x border-dashed border-[#C8C4C0] px-4 py-6 sm:grid-cols-2 sm:gap-5 sm:px-6 sm:py-8 lg:grid-cols-3 xl:grid-cols-4 min-[2000px]:max-w-screen-2xl min-[2000px]:gap-6'>
 
             <CertificateCard
               image='/sertifikat/wordpress/wordpress-development.webp'
@@ -176,8 +176,8 @@ function App() {
         </div>
 
         {/* Section Pagination: meneruskan garis dashed kiri-kanan & garis pemisah menuju footer */}
-        <div className='w-full border-b border-dashed border-[#C8C4C0] px-4 sm:px-6'>
-          <section className='mx-auto w-full max-w-screen-2xl border-x border-dashed border-[#C8C4C0] px-5 py-5'>
+        <div className='w-full border-b border-dashed border-[#C8C4C0] px-3 sm:px-6 lg:px-10 xl:px-14'>
+          <section className='mx-auto w-full max-w-8xl border-x border-dashed border-[#C8C4C0] px-4 py-5 sm:px-6 min-[2000px]:max-w-screen-2xl'>
             <Pagination className='text-[#353535]'>
               <PaginationContent>
                 <PaginationItem>
