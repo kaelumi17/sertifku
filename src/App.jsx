@@ -31,13 +31,17 @@ import Footer from './components/Footer';
 function App() {
 
   return (
-    <div className='flex min-h-screen flex-col'>
+      <div className='flex min-h-screen flex-col'>
 
+      {/*Header Halaman, berisi logo web dan profile*/}
       <Header />
 
+      {/* Bagian utama halaman web, fitur dropdown, pencarian dan card sertifikat */}
       <main className='flex flex-1 flex-col'>
         <div className='w-full border-b border-dashed border-[#C8C4C0] px-3 sm:px-6 lg:px-10 xl:px-14'>
           <div className='mx-auto flex w-full max-w-8xl flex-col items-stretch justify-between gap-3 border-x border-dashed border-[#C8C4C0] px-4 py-3.5 sm:flex-row sm:items-center sm:px-6 sm:py-4 min-[2000px]:max-w-screen-2xl'>
+            
+            {/* Menu filter dropdown*/}
             <DropdownMenu>
               <DropdownMenuTrigger render={<Button variant="outline" />} className='flex h-10 w-full justify-between gap-2 rounded-xl border-[0.5px] bg-[#F8F7F7] px-4 sm:w-36'>
                 Semua
@@ -82,6 +86,7 @@ function App() {
           </div>
         </div>
 
+        {/* Card Sertifikat */}
         <div className='flex w-full flex-1 flex-col border-b border-dashed border-[#C8C4C0] px-3 sm:px-6 lg:px-10 xl:px-14'>
           <section className='mx-auto grid w-full max-w-8xl flex-1 content-start grid-cols-1 gap-4 border-x border-dashed border-[#C8C4C0] px-4 py-6 sm:grid-cols-2 sm:gap-5 sm:px-6 sm:py-8 lg:grid-cols-3 xl:grid-cols-4 min-[2000px]:max-w-screen-2xl min-[2000px]:gap-6'>
 
@@ -173,6 +178,7 @@ function App() {
           </section>
         </div>
 
+        {/* Menu Paginasi */}
         <div className='w-full border-b border-dashed border-[#C8C4C0] px-3 sm:px-6 lg:px-10 xl:px-14'>
           <section className='mx-auto w-full max-w-8xl border-x border-dashed border-[#C8C4C0] px-4 py-5 sm:px-6 min-[2000px]:max-w-screen-2xl'>
             <Pagination className='text-[#353535]'>
@@ -204,9 +210,9 @@ function App() {
 
       </main>
 
+      {/* Bagian Footer */}
       <Footer />
-
-    </div>
+      </div>
   )
 }
 
