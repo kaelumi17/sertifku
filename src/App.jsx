@@ -27,8 +27,118 @@ import CertificateCard from './components/CertificateCard';
 import Header from './components/Header';
 
 import Footer from './components/Footer';
+import { useState } from 'react';
+
+const certificates = [
+  {
+    id: 1,
+    image: '/sertifikat/wordpress/wordpress-development.webp',
+    title: 'Wordpress Development',
+    category: 'Wordpress',
+    date: 'Oct 2025',
+    issuer: 'MySkill',
+  },
+  {
+    id: 2,
+    image: '/sertifikat/ai-engineer/ai-engineer.webp',
+    title: 'AI Engineer',
+    category: 'AI Engineer',
+    date: 'Jul 2026',
+    issuer: 'IBM x Dicoding',
+  },
+  {
+    id: 3,
+    image: '/sertifikat/fullstack/Belajar Back-End Pemula dengan JavaScript.webp',
+    title: 'Belajar Back-End Pemula dengan JavaScript',
+    category: 'Full-Stack',
+    date: 'Nov 2026',
+    issuer: 'Dicoding',
+  },
+  {
+    id: 4,
+    image: '/sertifikat/fullstack/Belajar Dasar AI.webp',
+    title: 'Belajar Dasar AI',
+    category: 'Full-Stack',
+    date: 'Aug 2026',
+    issuer: 'Dicoding',
+  },
+  {
+    id: 5,
+    image: '/sertifikat/fullstack/Belajar Dasar Git dengan GitHub.webp',
+    title: 'Belajar Dasar Git dengan GitHub',
+    category: 'Full-Stack',
+    date: 'Aug 2026',
+    issuer: 'Dicoding',
+  },
+  {
+    id: 6,
+    image: '/sertifikat/fullstack/Belajar Dasar Pemrograman JavaScript.webp',
+    title: 'Belajar Dasar Pemrograman JavaScript',
+    category: 'Full-Stack',
+    date: 'Sep 2026',
+    issuer: 'Dicoding',
+  },
+  {
+    id: 7,
+    image: '/sertifikat/fullstack/Belajar Dasar Pemrograman Web.webp',
+    title: 'Belajar Dasar Pemrograman Web',
+    category: 'Full-Stack',
+    date: 'Sep 2026',
+    issuer: 'Dicoding',
+  },
+  {
+    id: 8,
+    image: '/sertifikat/fullstack/Belajar Fundamental Aplikasi Web dengan React.webp',
+    title: 'Belajar Fundamental Aplikasi Web dengan React',
+    category: 'Full-Stack',
+    date: 'Okt 2026',
+    issuer: 'Dicoding',
+  },
+  {
+    id: 9,
+    image: '/sertifikat/fullstack/Belajar Membuat Aplikasi Web dengan React.webp',
+    title: 'Belajar Membuat Aplikasi Web dengan React',
+    category: 'Full-Stack',
+    date: 'Sep 2026',
+    issuer: 'Dicoding',
+  },
+  {
+    id: 10,
+    image: '/sertifikat/fullstack/Belajar Membuat Front-End Web untuk Pemula.webp',
+    title: 'Belajar Membuat Front-End Web untuk Pemula',
+    category: 'Full-Stack',
+    date: 'Sep 2026',
+    issuer: 'Dicoding',
+  },
+  {
+    id: 11,
+    image: '/sertifikat/fullstack/Memulai Dasar Pemrograman untuk Menjadi Pengembang.webp',
+    title: 'Memulai Dasar Pemrograman untuk Menjadi Pengembang Software',
+    category: 'Full-Stack',
+    date: 'Aug 2026',
+    issuer: 'Dicoding',
+  },
+  {
+    id: 12,
+    image: '/sertifikat/fullstack/Pengenalan ke Logika Pemrograman (Programming Logic 101).webp',
+    title: 'Pengenalan ke Logika Pemrograman (Programming Logic 101)',
+    category: 'Full-Stack',
+    date: 'Aug 2026',
+    issuer: 'Dicoding',
+  },
+];
 
 function App() {
+
+  // selectedCategory = nilai kategori yang sedang aktif saat ini (awalnya 'Semua')
+  // setSelectedCategory = fungsi untuk mengubah nilai selectedCategory
+  const [selectedCategory, setSelectedCategory] = useState('Semua');
+
+  // Jika kategori 'Semua', pakai seluruh data certificates.
+  // Jika bukan, saring hanya item yang category-nya sama persis dengan selectedCategory.
+  const filteredCertificates = selectedCategory === 'Semua' 
+  ? certificates
+  : certificates.filter((item) => item.category === selectedCategory);
 
   return (
       <div className='flex min-h-screen flex-col'>
@@ -44,14 +154,16 @@ function App() {
             {/* Menu filter dropdown*/}
             <DropdownMenu>
               <DropdownMenuTrigger render={<Button variant="outline" />} className='cursor-pointer flex h-10 w-full justify-between gap-2 rounded-xl border-[0.5px] bg-[#F8F7F7] px-4 sm:w-36'>
-                Semua
+                {selectedCategory}
                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-chevron-down preview-icon"><path d="m6 9 6 6 6-6" /></svg>
               </DropdownMenuTrigger>
               <DropdownMenuContent>
                 <DropdownMenuGroup>
-                  <DropdownMenuItem>UI/UX Design</DropdownMenuItem>
-                  <DropdownMenuItem>Full Stack</DropdownMenuItem>
-                  <DropdownMenuItem>AI Engineer</DropdownMenuItem>
+                  <DropdownMenuItem onClick={() => setSelectedCategory('Semua')}>Semua</DropdownMenuItem>
+                  <DropdownMenuItem onClick={() => setSelectedCategory('UI/UX Design')}>UI/UX Design</DropdownMenuItem>
+                  <DropdownMenuItem onClick={() => setSelectedCategory('Full-Stack')}>Full-Stack</DropdownMenuItem>
+                  <DropdownMenuItem onClick={() => setSelectedCategory('Wordpress')}>Wordpress</DropdownMenuItem>
+                  <DropdownMenuItem onClick={() => setSelectedCategory('AI Engineer')}>AI Engineer</DropdownMenuItem>
                 </DropdownMenuGroup>
               </DropdownMenuContent>
             </DropdownMenu>
@@ -90,90 +202,16 @@ function App() {
         <div className='flex w-full flex-1 flex-col border-b border-dashed border-[#C8C4C0] px-3 sm:px-6 lg:px-10 xl:px-14'>
           <section className='mx-auto grid w-full max-w-8xl flex-1 content-start grid-cols-1 gap-4 border-x border-dashed border-[#C8C4C0] px-4 py-6 sm:grid-cols-2 sm:gap-5 sm:px-6 sm:py-8 lg:grid-cols-3 xl:grid-cols-4 min-[2000px]:max-w-screen-2xl min-[2000px]:gap-6'>
 
-            <CertificateCard
-              image='/sertifikat/wordpress/wordpress-development.webp'
-              title='Wordpress Development'
-              category='Wordpress'
-              date='Oct 2025'
-              issuer='MySkill' />
-
-            <CertificateCard
-              image='/sertifikat/ai-engineer/ai-engineer.webp'
-              title='AI Engineer'
-              category='Artificial Intelligence'
-              date='Jul 2026'
-              issuer='IBM x Dicoding'
-            />
-
-            <CertificateCard
-              image='/sertifikat/fullstack/Belajar Back-End Pemula dengan JavaScript.webp'
-              title='Belajar Back-End Pemula dengan JavaScript'
-              category='Full-Stack'
-              date='Nov 2026'
-              issuer='Dicoding' />
-
-            <CertificateCard
-              image='/sertifikat/fullstack/Belajar Dasar AI.webp'
-              title='Belajar Dasar AI'
-              category='Full-Stack'
-              date='Aug 2026'
-              issuer='Dicoding' />
-
-            <CertificateCard
-              image='/sertifikat/fullstack/Belajar Dasar Git dengan GitHub.webp'
-              title='Belajar Dasar Git dengan GitHub'
-              category='Full-Stack'
-              date='Aug 2026'
-              issuer='Dicoding' />
-
-            <CertificateCard
-              image='/sertifikat/fullstack/Belajar Dasar Pemrograman JavaScript.webp'
-              title='Belajar Dasar Pemrograman JavaScript'
-              category='Full-Stack'
-              date='Sep 2026'
-              issuer='Dicoding' />
-
-            <CertificateCard
-              image='/sertifikat/fullstack/Belajar Dasar Pemrograman Web.webp'
-              title='Belajar Dasar Pemrograman Web'
-              category='Full-Stack'
-              date='Sep 2026'
-              issuer='Dicoding' />
-
-            <CertificateCard
-              image='/sertifikat/fullstack/Belajar Fundamental Aplikasi Web dengan React.webp'
-              title='Belajar Fundamental Aplikasi Web dengan React'
-              category='Full-Stack'
-              date='Okt 2026'
-              issuer='Dicoding' />
-
-            <CertificateCard
-              image='/sertifikat/fullstack/Belajar Membuat Aplikasi Web dengan React.webp'
-              title='Belajar Membuat Aplikasi Web dengan React'
-              category='Full-Stack'
-              date='Sep 2026'
-              issuer='Dicoding' />
-
-            <CertificateCard
-              image='/sertifikat/fullstack/Belajar Membuat Front-End Web untuk Pemula.webp'
-              title='Belajar Membuat Front-End Web untuk Pemula'
-              category='Full-Stack'
-              date='Sep 2026'
-              issuer='Dicoding' />
-
-            <CertificateCard
-              image='/sertifikat/fullstack/Memulai Dasar Pemrograman untuk Menjadi Pengembang.webp'
-              title='Memulai Dasar Pemrograman untuk Menjadi Pengembang Software'
-              category='Full-Stack'
-              date='Aug 2026'
-              issuer='Dicoding' />
-
-            <CertificateCard
-              image='/sertifikat/fullstack/Pengenalan ke Logika Pemrograman (Programming Logic 101).webp'
-              title='Pengenalan ke Logika Pemrograman (Programming Logic 101)'
-              category='Full-Stack'
-              date='Aug 2026'
-              issuer='Dicoding' />
+            {filteredCertificates.map((cert) => (
+              <CertificateCard
+                key={cert.id}
+                image={cert.image}
+                title={cert.title}
+                category={cert.category}
+                date={cert.date}
+                issuer={cert.issuer}
+              />
+            ))}
 
           </section>
         </div>
