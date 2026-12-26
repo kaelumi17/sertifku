@@ -43,7 +43,7 @@ function App() {
             
             {/* Menu filter dropdown*/}
             <DropdownMenu>
-              <DropdownMenuTrigger render={<Button variant="outline" />} className='flex h-10 w-full justify-between gap-2 rounded-xl border-[0.5px] bg-[#F8F7F7] px-4 sm:w-36'>
+              <DropdownMenuTrigger render={<Button variant="outline" />} className='cursor-pointer flex h-10 w-full justify-between gap-2 rounded-xl border-[0.5px] bg-[#F8F7F7] px-4 sm:w-36'>
                 Semua
                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-chevron-down preview-icon"><path d="m6 9 6 6 6-6" /></svg>
               </DropdownMenuTrigger>
@@ -163,7 +163,7 @@ function App() {
 
             <CertificateCard
               image='/sertifikat/fullstack/Memulai Dasar Pemrograman untuk Menjadi Pengembang.webp'
-              title='Memulai Dasar Pemrograman untuk Menjadi Pengembang'
+              title='Memulai Dasar Pemrograman untuk Menjadi Pengembang Software'
               category='Full-Stack'
               date='Aug 2026'
               issuer='Dicoding' />

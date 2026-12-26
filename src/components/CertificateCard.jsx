@@ -1,16 +1,18 @@
 import React from 'react'
+import { ArrowUpRight } from 'lucide-react'
 
 // { image, title, category, date, issuer } adalah props yang dikirim dari App.jsx
 function CertificateCard({ image, title, category, date, issuer }) {
   return (
-    <article className='flex h-full flex-col overflow-hidden rounded-2xl border border-[#d7d2cd] bg-[#F8F7F7] p-3 shadow-[0_1px_2px_rgba(0,0,0,0.03)] transition hover:border-[#9E9A96] hover:shadow-md'>
+    <article className='group flex h-full cursor-pointer flex-col overflow-hidden rounded-2xl border border-[#d7d2cd] bg-[#F7F6F5] p-3 shadow-[0_1px_2px_rgba(0,0,0,0.03)]'>
 
-      <div className='flex aspect-[16/9] w-full items-center justify-center overflow-hidden rounded-xl bg-white/80 p-2'>
+      <div className='relative flex aspect-[16/9] w-full items-center justify-center overflow-hidden rounded-xl bg-white/80 p-2'>
         <img
           src={image}
           alt={title}
-          className='h-full w-full object-contain'
+          className='h-full w-full object-contain transition-transform duration-300 ease-out group-hover:scale-[1.07]'
         />
+
       </div>
 
       <div className='mt-3 flex flex-1 flex-col'>
