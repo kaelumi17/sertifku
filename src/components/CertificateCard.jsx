@@ -1,5 +1,4 @@
 import React from 'react'
-import { ArrowUpRight } from 'lucide-react'
 
 // { image, title, category, date, issuer } adalah props yang dikirim dari App.jsx
 function CertificateCard({ image, title, category, date, issuer }) {
@@ -12,7 +11,6 @@ function CertificateCard({ image, title, category, date, issuer }) {
           alt={title}
           className='h-full w-full object-contain transition-transform duration-300 ease-out group-hover:scale-[1.07]'
         />
-
       </div>
 
       <div className='mt-3 flex flex-1 flex-col'>

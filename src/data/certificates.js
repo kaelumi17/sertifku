@@ -6,6 +6,7 @@ const certificates = [
     category: 'Wordpress',
     date: 'Oct 2025',
     issuer: 'MySkill',
+    featured: true,
   },
   {
     id: 2,
@@ -14,6 +15,7 @@ const certificates = [
     category: 'AI Engineer',
     date: 'Jul 2026',
     issuer: 'IBM x Dicoding',
+    featured: true,
   },
   {
     id: 3,
