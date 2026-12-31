@@ -19,10 +19,10 @@ function CertificatePagination({ currentPage, totalPages, onPageChange }) {
   };
 
   return (
-    <div className='w-full border-b border-dashed border-[#C8C4C0] px-3 sm:px-6 lg:px-10 xl:px-14'>
-      <section className='mx-auto w-full max-w-8xl border-x border-dashed border-[#C8C4C0] px-4 py-5 sm:px-6 min-[2000px]:max-w-screen-2xl'>
+    <div className='w-full border-dashed border-[#C8C4C0] px-0 sm:px-6 lg:px-10 xl:px-14'>
+      <section className='mx-auto w-full max-w-8xl border-dashed border-[#C8C4C0] px-0 py-0 sm:px-6 sm:py-5 min-[2000px]:max-w-screen-2xl'>
         <Pagination className='text-[#353535]'>
-          <PaginationContent>
+          <PaginationContent className='flex-wrap justify-center gap-y-1'>
             <PaginationItem>
               <PaginationPrevious
                 href='#'
