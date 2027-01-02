@@ -321,6 +321,14 @@ const certificates = [
     date: 'Feb 2026',
     issuer: 'Dicoding',
   },
+  {
+    id: 41,
+    image: '/sertifikat/uiux/designing-landing-page-ui.webp',
+    title: 'Designing Landing Page UI',
+    category: 'UI/UX Design',
+    date: 'Jan 2027',
+    issuer: 'MySkill',
+  },
 ];
 
 export default certificates;
